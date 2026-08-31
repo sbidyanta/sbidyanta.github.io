@@ -91,6 +91,73 @@ nav a[aria-current="page"] {
   border-bottom-color: var(--accent);
 }
 
+/* ---------- nav dropdown ---------- */
+
+.nav-item { position: relative; }
+
+.nav-item > a::after {
+  content: " ▾";
+  font-size: 10px;
+  vertical-align: 2px;
+}
+
+.nav-item .dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 12px;
+  min-width: 240px;
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  border-radius: 3px;
+  padding: 6px 0;
+  box-shadow: 0 6px 18px rgba(32, 41, 58, 0.10);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  z-index: 30;
+}
+
+.nav-item:hover .dropdown,
+.nav-item:focus-within .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown a {
+  display: block;
+  padding: 9px 16px;
+  border-bottom: none;
+  white-space: nowrap;
+  letter-spacing: 0.06em;
+}
+
+.dropdown a:hover {
+  color: var(--accent);
+  background: var(--paper-deep);
+}
+
+@media (max-width: 700px) {
+  .nav-item .dropdown {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+    box-shadow: none;
+    border: none;
+    background: transparent;
+    margin-top: 4px;
+    padding-left: 12px;
+  }
+  .nav-item:hover .dropdown,
+  .nav-item:focus-within .dropdown {
+    display: block;
+  }
+}
+
 /* ---------- main content ---------- */
 
 main { padding: 56px 0 80px; }

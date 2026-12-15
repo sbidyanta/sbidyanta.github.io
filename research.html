@@ -8,7 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="wide">
 
   <header>
     <div class="wrap">
@@ -63,224 +63,231 @@
         </p>
       </div>
 
-      <div class="section">
-        <h2>Dissertation</h2>
-        <div class="entry">
-          <h3>Analyzing the Causes of Nuclear Proliferation: A Multi-Method Approach</h3>
-          <p class="meta">Expected defense — April 2027</p>
-          <p>
-            My dissertation examines the causes of nuclear proliferation
-            using a mixed-methods approach that combines quantitative
-            tools, machine learning, and historical case studies. The
-            findings indicate that security concerns remain a central
-            driver of proliferation decisions, while technological factors
-            — particularly the transfer of dual-use technologies — have
-            grown increasingly important in recent decades.
-          </p>
-          <ol>
-            <li>
-              <strong>Updating the determinants of nuclear proliferation</strong>
-              — replicates Jo and Gartzke (2007) with an expanded dataset
-              covering 1939–2014.
-            </li>
-            <li>
-              <strong>Updating the correlates of nuclear proliferation</strong>
-              — replicates Singh and Way (2004) with an expanded dataset
-              covering 1939–2014.
-            </li>
-            <li>
-              <strong>Why States Abandon the Bomb </strong>
-              — uses a multi-state survival approach on the extended Jo and Gartzke 
-              dataset to see which factors push a pursuing state towards nuclear terminations
-              versus those that push it towards acquiring nuclear weapons. 
-            </li>
-            <li>
-              <strong>Status, Prestige, and the Bomb</strong>
-              — argues that status and prestige are important drivers of
-              nuclear pursuit, useful for explaining cases not accounted for
-              by rationalist causes, via three pathways (rising powers,
-              declining powers, and cause attachment) illustrated through
-              case studies of the Shah's Iran, Gaddafi's Libya, and
-              Argentina.
-            </li>
-          </ol>
-        </div>
-      </div>
+      <div class="research-grid">
 
-      <div class="section">
-        <h2>Working papers</h2>
+        <nav class="research-tabs" aria-label="Research sections">
+          <a id="tab-dissertation" href="#dissertation">Dissertation</a>
+          <a id="tab-publications" href="#publications">Publications</a>
+          <a id="tab-working-papers" href="#working-papers">Working papers</a>
+          <a id="tab-works-in-progress" href="#works-in-progress">Works in progress</a>
+        </nav>
 
-        <div class="entry">
-          <h3>Why States Abandon the Bomb: A Multi-State Survival Analysis of Nuclear Weapons Program Termination</h3>
-          <p class="meta">Presented at APSA 2026 and the Cato Junior Scholars Symposium 2026</p>
-          <p>What prompts states to terminate their pursuit of nuclear weapons? The literature on nuclear proliferation 
-            has paid considerably less attention to this question. This paper seeks to answer the question through a 
-            multi-state survival model. Through this, I test three models of nuclear reversal, namely, the security model, 
-            the domestic politics model and the external pressure model. I find that states with nuclear armed rivals are 
-            more likely to reverse course, while those with conventionally powerful rivals are less likely to do so. Newer 
-            leadership is also more likely to be amenable to reversal. The effect of sanctions on inducing reversal is 
-            conditional: while sustained sanctions are more effective, the mere intensity of sanctions is not an indicator 
-            of effectiveness. This has important policy implications; the international community must support new leaders 
-            to bring about change in states’ nuclear policies, and must think carefully about imposing sanctions, and even 
-            more carefully about sanctions relief for countries who are already proliferating. </p>
-          <p class="meta"><a href="papers/nuclear-program-termination.pdf">Working paper (PDF)</a></p>
-        </div>
+        <div class="research-main">
 
-        <div class="entry">
-          <h3>Does Ideology Matter? A Dyadic Analysis of Conflict Incidence</h3>
-          <p class="meta">Presented at PJSA 2026</p>
-          <p> 
-            How does the ideological orientation of national leaders affect conflict incidence at the dyadic level? 
-            While the literature on interstate conflict has emphasized structural factors such as the balance of power, 
-            geographic proximity, alliances and regime type, the role of leader ideology is an underexplored aspect, 
-            especially at the dyadic level. I argue that leader ideology affects conflict incidence through two main 
-            mechanisms. Firstly, ideological distance increases mutual threat perception by reinforcing in-group/out-group 
-            distinctions, resulting in heightened mistrust and increased risk for conflict. Secondly, ideological orientation 
-            shapes foreign policy preferences, with ideologically extreme leaders being more likely to challenge the status-quo 
-            and centrist leaders being more likely to prefer maintaining status quo. Based on these, I propose three hypotheses 
-            looking at right-wing presence, centrist presence and ideological distance. To empirically evaluate them, I use a 
-            dyad-year research design with ideology measured on a left-right-center categorization from Herre (2023). I find 
-            that while presence of right-wing or centrist leaders only marginally contributes to explaining rates of conflict 
-            incidence, ideological distance is a significant drivers of conflict. My research contributes to ongoing debates 
-            on the relative importance of domestic versus structural factors in international conflict by showing how leader 
-            ideological pairings plays an important role in explaining conflict beyond material or institutional factors. 
-          </p>
+        <section class="research-panel" id="dissertation" aria-labelledby="tab-dissertation">
+          <h2 class="sr-only">Dissertation</h2>
+          <div class="entry">
+            <h3>Analyzing the Causes of Nuclear Proliferation: A Multi-Method Approach</h3>
+            <p class="meta">Expected defense — April 2027</p>
+            <p>
+              My dissertation examines the causes of nuclear proliferation
+              using a mixed-methods approach that combines quantitative
+              tools, machine learning, and historical case studies. The
+              findings indicate that security concerns remain a central
+              driver of proliferation decisions, while technological factors
+              — particularly the transfer of dual-use technologies — have
+              grown increasingly important in recent decades.
+            </p>
+            <ol>
+              <li>
+                <strong>Updating the determinants of nuclear proliferation</strong>
+                — replicates Jo and Gartzke (2007) with an expanded dataset
+                covering 1939–2014.
+              </li>
+              <li>
+                <strong>Updating the correlates of nuclear proliferation</strong>
+                — replicates Singh and Way (2004) with an expanded dataset
+                covering 1939–2014.
+              </li>
+              <li>
+                <strong>Why States Abandon the Bomb </strong>
+                — uses a multi-state survival approach on the extended Jo and Gartzke 
+                dataset to see which factors push a pursuing state towards nuclear terminations
+                versus those that push it towards acquiring nuclear weapons. 
+              </li>
+              <li>
+                <strong>Status, Prestige, and the Bomb</strong>
+                — argues that status and prestige are important drivers of
+                nuclear pursuit, useful for explaining cases not accounted for
+                by rationalist causes, via three pathways (rising powers,
+                declining powers, and cause attachment) illustrated through
+                case studies of the Shah's Iran, Gaddafi's Libya, and
+                Argentina.
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="research-panel" id="publications" aria-labelledby="tab-publications">
+          <h2 class="sr-only">Publications</h2>
+          <div class="entry">
+            <h3>Review of <em>Coercing Syria on Chemical Weapons: A Case Study of Deterrence and Coercive Diplomacy</em></h3>
+            <p class="meta">Book review · <em>International Affairs</em> 102, no. 5 (2026): 1867–1868.</p>
+          </div>
+
+          <div class="entry">
+            <h3>Hyperrealism and Realist International Relations Theory</h3>
+            <p class="meta"><em>World Affairs: The Journal of International Issues</em> 26, no. 2 (2022): 10–23.</p>
+          </div>
+
+          <div class="entry">
+            <h3>Geopolitics of Proliferation of Armed Unmanned Aerial Vehicles</h3>
+            <p class="meta"><em>Panoply Journal</em> 2 (2021): 8–15.</p>
+          </div>
+
+          <div class="entry">
+            <h3>External Intervention and the Arab Spring</h3>
+            <p class="meta"><em>Journal of Global Politics and Current Diplomacy</em> 9, no. 2 (2021): 45–65.</p>
+          </div>
+        </section>
+
+        <section class="research-panel" id="working-papers" aria-labelledby="tab-working-papers">
+          <h2 class="sr-only">Working papers</h2>
+          <div class="entry">
+            <h3>Why States Abandon the Bomb: A Multi-State Survival Analysis of Nuclear Weapons Program Termination</h3>
+            <p class="meta">Presented at APSA 2026 and the Cato Junior Scholars Symposium 2026</p>
+            <p>What prompts states to terminate their pursuit of nuclear weapons? The literature on nuclear proliferation 
+              has paid considerably less attention to this question. This paper seeks to answer the question through a 
+              multi-state survival model. Through this, I test three models of nuclear reversal, namely, the security model, 
+              the domestic politics model and the external pressure model. I find that states with nuclear armed rivals are 
+              more likely to reverse course, while those with conventionally powerful rivals are less likely to do so. Newer 
+              leadership is also more likely to be amenable to reversal. The effect of sanctions on inducing reversal is 
+              conditional: while sustained sanctions are more effective, the mere intensity of sanctions is not an indicator 
+              of effectiveness. This has important policy implications; the international community must support new leaders 
+              to bring about change in states’ nuclear policies, and must think carefully about imposing sanctions, and even 
+              more carefully about sanctions relief for countries who are already proliferating. </p>
+            <p class="meta"><a href="papers/nuclear-program-termination.pdf">Working paper (PDF)</a></p>
+          </div>
+
+          <div class="entry">
+            <h3>Nuclear Stories of Taiwan and Israel: A Case Study into the Nuclear Window Approach</h3>
+            <p class="meta">Under review at <em>World Affairs</em></p>
+            <p>
+                 Why have so few states acquired nuclear weapons, despite widespread security motivations and
+            growing technological capabilities? This paper introduces the concept of a "nuclear window of
+            opportunity," arguing that successful proliferation requires the alignment of four conditions:
+            motivating demand-side and enabling supply-side factors, and the absence of discouraging
+            demand-side and constraining supply-side factors. Partial alignment may result in nuclear
+            exploration or pursuit, but acquisition requires all four factors to align. I apply this concept
+            to compare the nuclear trajectories of Israel and Taiwan — two states with similar backgrounds
+            but different proliferation outcomes — showing that Israel experienced a sustained alignment of
+            all four factors enabling acquisition, while Taiwan never did. By integrating existing
+            explanations into a conditional, multi-causal framework, the nuclear window approach explains
+            both the rarity of successful proliferation and variation in proliferation outcomes.
+            </p>
           
+            <p class="meta"><a href="papers/nuclear-window-israel-taiwan.pdf">Working paper (PDF)</a></p>
+          </div>
+
+          <div class="entry">
+            <h3>Atoms for Status: Analysing the Shah's Pursuit of Nuclear Weapons</h3>
+            <p class="meta">Presented at MCAA 2025</p>
+            <p>
+              Before being deposed in the Iranian Revolution of 1979, the Shah of Iran briefly explored the nuclear 
+              weapons option. Traditional explanations centred around security and technology are insufficient to explain 
+              it. I attempt to explain this anomaly through looking at the role of status and prestige in a country’s 
+              decision making, specifically looking at status dissatisfaction within rising countries. I argue that newly 
+              oil-rich Iran saw itself as a hegemon in the Middle East region but felt that its status did not match its 
+              capabilities. As such, it attempted to use nuclear weapons as a status symbol to gain prestige. I look at 
+              both direct and indirect evidence, including comments made by the Shah mentioning nuclear weapons, as well 
+              as his acquisition of other status symbols such as fighter jets and nuclear power plants. 
+            </p>
+            <p class="meta"><a href="papers/atoms-for-status.pdf">Working paper (PDF)</a></p>
+          </div>
+
+          <div class="entry">
+            <h3>Nuclear Umbrellas, Norms, and Nonproliferation: Explaining India's 1964 Quest for a Nuclear Guarantee</h3>
+            <p class="meta">Presented at ISA 2026</p>
+            <p> 
+            Following the 1962 Sino-Indian war and the 1964 Chinese nuclear tests, could an overt US nuclear guarantee 
+              over India have prevented Indian nuclear proliferation? Why was the US reluctant to give such a guarantee 
+              to a non-treaty partner facing the threat of communist aggression? My research analyses Indo-US relations 
+              from 1962 till 1971 to explore these questions. I argue that US reluctance came from a misunderstanding of 
+              India’s policy of Non-Alignment, viewing an explicit guarantee as incompatible with it. For India, however, 
+              a nuclear guarantee was seen as a right derived from its status as a non-nuclear nation, and a bilateral 
+              treaty with the U.S. was not considered necessary. The Indian leadership linked non-proliferation with inclusion 
+              under the nuclear umbrella, not only as a matter of international law but also, following the Chinese nuclear 
+              tests and the threat of Chinese coercion, to pacify internal clamor for an indigenous bomb. Following this, I 
+              argue that the failure to get an explicit US nuclear guarantee was pivotal in India’s eventual decision to 
+              acquire nuclear weapons. Beyond correcting the historical narrative, this has important implications for future 
+              non-proliferation strategies involving positive security assurances.
+  </p>
+            <p class="meta"><a href="papers/nuclear-umbrellas-india-1964.pdf">Working paper (PDF)</a></p>
+          </div>
+
+          <div class="entry">
+            <h3>Chasing Status: Explaining Gaddafi's Pursuit of the Bomb</h3>
+            <p class="meta">Under review at <em>Asian Politics &amp; Policy</em></p>
+            <p>
+              While most of the literature on proliferation focuses on security and technology based explanations, 
+              the role of status and prestige have largely been sidelined. I argue that they could be used as valuable 
+              lenses to explain the proliferation decision of those cases that cannot be explained by more mainstream 
+              causes. I take the case of Libya, which had a nuclear weapons program from 1970 till 2003. Libya did not 
+              have immediate security needs; their local conflicts against Chad didn’t warrant nuclear weapons, and 
+              nuclear Israel posed little threat. While intervention from the United States was a credible threat, it 
+              materialized much after Libya began its weapons program (and partly due to the weapons program itself). 
+              Libya didn’t have the financial means to pursue weapons, nor did it have a solid industrial base to sustain 
+              the effort. Rhetorically, the Libyan weapons were aimed to ‘liberate Palestine’  (although little was said 
+              as to how it would be done). One can again use the status and prestige dynamic to explain this outcome. 
+              Libya under Ghaddafi wanted to assume the mantle that Egypt had under Nasser as the leader of the Arab world.  
+              Possession of nuclear weapons would have given Libya this role, especially as it would have been the sole 
+              Arab power to match Israel’s nuclear weapons. Rhetorically, the Libyan weapons were aimed to ‘liberate Palestine’  
+              (although little was said as to how it would be done). This quest for status drove Libya to pursue nuclear 
+              weapons where other factors would normally not have supported this decision. 
+  
+            </p>
+            <p class="meta"><a href="papers/chasing-status-gaddafi.pdf">Working paper (PDF)</a></p>
+          </div>
+        </section>
+
+        <section class="research-panel" id="works-in-progress" aria-labelledby="tab-works-in-progress">
+          <h2 class="sr-only">Works in progress</h2>
+          <div class="entry">
+            <h3>Does Ideology Matter? A Dyadic Analysis of Conflict Incidence</h3>
+            <p class="meta">Presented at PJSA 2026</p>
+            <p> 
+              How does the ideological orientation of national leaders affect conflict incidence at the dyadic level? 
+              While the literature on interstate conflict has emphasized structural factors such as the balance of power, 
+              geographic proximity, alliances and regime type, the role of leader ideology is an underexplored aspect, 
+              especially at the dyadic level. I argue that leader ideology affects conflict incidence through two main 
+              mechanisms. Firstly, ideological distance increases mutual threat perception by reinforcing in-group/out-group 
+              distinctions, resulting in heightened mistrust and increased risk for conflict. Secondly, ideological orientation 
+              shapes foreign policy preferences, with ideologically extreme leaders being more likely to challenge the status-quo 
+              and centrist leaders being more likely to prefer maintaining status quo. Based on these, I propose three hypotheses 
+              looking at right-wing presence, centrist presence and ideological distance. To empirically evaluate them, I use a 
+              dyad-year research design with ideology measured on a left-right-center categorization from Herre (2023). I find 
+              that while presence of right-wing or centrist leaders only marginally contributes to explaining rates of conflict 
+              incidence, ideological distance is a significant drivers of conflict. My research contributes to ongoing debates 
+              on the relative importance of domestic versus structural factors in international conflict by showing how leader 
+              ideological pairings plays an important role in explaining conflict beyond material or institutional factors. 
+            </p>
+            
+          </div>
+
+          <div class="entry">
+            <h3>Pixeled OPSEC in Focus: Video Content Analysis of the 2023–2025 Gaza-Israel War</h3>
+            <p class="meta">With Michael Loadenthal · Under review at <em>Media, War &amp; Conflict</em> · Presented at TASM 2026 and PJSA 2026</p>
+            <p> Abstract available upon request</p>
+          </div>
+
+          <div class="entry">
+            <h3>Indo-US Cyber Cooperation: Challenges and Opportunities</h3>
+            <p class="meta">Presented at the ISA International Security Studies Section Conference 2025</p>
+            <p> Abstract available upon request </p>
+          </div>
+
+          <div class="entry">
+            <h3>Can Counterforce Work? Examining South Asian Nuclear Dynamics through Nuclear Superiority</h3>
+            <p class="meta">Presented at MPSA 2025</p>
+            <p> Abstract available upon request </p>
+          </div>
+        </section>
+
         </div>
-
-        <div class="entry">
-          <h3>Nuclear Stories of Taiwan and Israel: A Case Study into the Nuclear Window Approach</h3>
-          <p class="meta">Under review at <em>World Affairs</em></p>
-          <p>
-               Why have so few states acquired nuclear weapons, despite widespread security motivations and
-          growing technological capabilities? This paper introduces the concept of a "nuclear window of
-          opportunity," arguing that successful proliferation requires the alignment of four conditions:
-          motivating demand-side and enabling supply-side factors, and the absence of discouraging
-          demand-side and constraining supply-side factors. Partial alignment may result in nuclear
-          exploration or pursuit, but acquisition requires all four factors to align. I apply this concept
-          to compare the nuclear trajectories of Israel and Taiwan — two states with similar backgrounds
-          but different proliferation outcomes — showing that Israel experienced a sustained alignment of
-          all four factors enabling acquisition, while Taiwan never did. By integrating existing
-          explanations into a conditional, multi-causal framework, the nuclear window approach explains
-          both the rarity of successful proliferation and variation in proliferation outcomes.
-          </p>
-        
-          <p class="meta"><a href="papers/nuclear-window-israel-taiwan.pdf">Working paper (PDF)</a></p>
-        </div>
-
-        <div class="entry">
-          <h3>Atoms for Status: Analysing the Shah's Pursuit of Nuclear Weapons</h3>
-          <p class="meta">Presented at MCAA 2025</p>
-          <p>
-            Before being deposed in the Iranian Revolution of 1979, the Shah of Iran briefly explored the nuclear 
-            weapons option. Traditional explanations centred around security and technology are insufficient to explain 
-            it. I attempt to explain this anomaly through looking at the role of status and prestige in a country’s 
-            decision making, specifically looking at status dissatisfaction within rising countries. I argue that newly 
-            oil-rich Iran saw itself as a hegemon in the Middle East region but felt that its status did not match its 
-            capabilities. As such, it attempted to use nuclear weapons as a status symbol to gain prestige. I look at 
-            both direct and indirect evidence, including comments made by the Shah mentioning nuclear weapons, as well 
-            as his acquisition of other status symbols such as fighter jets and nuclear power plants. 
-          </p>
-          <p class="meta"><a href="papers/atoms-for-status.pdf">Working paper (PDF)</a></p>
-        </div>
-
-        <div class="entry">
-          <h3>Nuclear Umbrellas, Norms, and Nonproliferation: Explaining India's 1964 Quest for a Nuclear Guarantee</h3>
-          <p class="meta">Presented at ISA 2026</p>
-          <p> 
-          Following the 1962 Sino-Indian war and the 1964 Chinese nuclear tests, could an overt US nuclear guarantee 
-            over India have prevented Indian nuclear proliferation? Why was the US reluctant to give such a guarantee 
-            to a non-treaty partner facing the threat of communist aggression? My research analyses Indo-US relations 
-            from 1962 till 1971 to explore these questions. I argue that US reluctance came from a misunderstanding of 
-            India’s policy of Non-Alignment, viewing an explicit guarantee as incompatible with it. For India, however, 
-            a nuclear guarantee was seen as a right derived from its status as a non-nuclear nation, and a bilateral 
-            treaty with the U.S. was not considered necessary. The Indian leadership linked non-proliferation with inclusion 
-            under the nuclear umbrella, not only as a matter of international law but also, following the Chinese nuclear 
-            tests and the threat of Chinese coercion, to pacify internal clamor for an indigenous bomb. Following this, I 
-            argue that the failure to get an explicit US nuclear guarantee was pivotal in India’s eventual decision to 
-            acquire nuclear weapons. Beyond correcting the historical narrative, this has important implications for future 
-            non-proliferation strategies involving positive security assurances.
-</p>
-          <p class="meta"><a href="papers/nuclear-umbrellas-india-1964.pdf">Working paper (PDF)</a></p>
-        </div>
-
-      </div>
-
-      <div class="section">
-        <h2>Other papers under review and presented</h2>
-
-        <div class="entry">
-          <h3>Pixeled OPSEC in Focus: Video Content Analysis of the 2023–2025 Gaza-Israel War</h3>
-          <p class="meta">With Michael Loadenthal · Under review at <em>Media, War &amp; Conflict</em> · Presented at TASM 2026 and PJSA 2026</p>
-          <p> Abstract available upon request</p>
-        </div>
-
-             <div class="entry">
-          <h3>Chasing Status: Explaining Gaddafi's Pursuit of the Bomb</h3>
-          <p class="meta">Under review at <em>Asian Politics &amp; Policy</em></p>
-          <p>
-            While most of the literature on proliferation focuses on security and technology based explanations, 
-            the role of status and prestige have largely been sidelined. I argue that they could be used as valuable 
-            lenses to explain the proliferation decision of those cases that cannot be explained by more mainstream 
-            causes. I take the case of Libya, which had a nuclear weapons program from 1970 till 2003. Libya did not 
-            have immediate security needs; their local conflicts against Chad didn’t warrant nuclear weapons, and 
-            nuclear Israel posed little threat. While intervention from the United States was a credible threat, it 
-            materialized much after Libya began its weapons program (and partly due to the weapons program itself). 
-            Libya didn’t have the financial means to pursue weapons, nor did it have a solid industrial base to sustain 
-            the effort. Rhetorically, the Libyan weapons were aimed to ‘liberate Palestine’  (although little was said 
-            as to how it would be done). One can again use the status and prestige dynamic to explain this outcome. 
-            Libya under Ghaddafi wanted to assume the mantle that Egypt had under Nasser as the leader of the Arab world.  
-            Possession of nuclear weapons would have given Libya this role, especially as it would have been the sole 
-            Arab power to match Israel’s nuclear weapons. Rhetorically, the Libyan weapons were aimed to ‘liberate Palestine’  
-            (although little was said as to how it would be done). This quest for status drove Libya to pursue nuclear 
-            weapons where other factors would normally not have supported this decision. 
-
-          </p>
-          <p class="meta"><a href="papers/chasing-status-gaddafi.pdf">Working paper (PDF)</a></p>
-        </div>
-
-        <div class="entry">
-          <h3>Indo-US Cyber Cooperation: Challenges and Opportunities</h3>
-          <p class="meta">Presented at the ISA International Security Studies Section Conference 2025</p>
-          <p> Abstract available upon request </p>
-        </div>
-
-        <div class="entry">
-          <h3>Can Counterforce Work? Examining South Asian Nuclear Dynamics through Nuclear Superiority</h3>
-          <p class="meta">Presented at MPSA 2025</p>
-          <p> Abstract available upon request </p>
-        </div>
-
-      </div>
-
-      <div class="section">
-        <h2>Publications</h2>
-
-        <div class="entry">
-          <h3>Review of <em>Coercing Syria on Chemical Weapons: A Case Study of Deterrence and Coercive Diplomacy</em></h3>
-          <p class="meta">Book review · <em>International Affairs</em> 102, no. 5 (2026): 1867–1868.</p>
-        </div>
-
-        <div class="entry">
-          <h3>Hyperrealism and Realist International Relations Theory</h3>
-          <p class="meta"><em>World Affairs: The Journal of International Issues</em> 26, no. 2 (2022): 10–23.</p>
-        </div>
-
-        <div class="entry">
-          <h3>Geopolitics of Proliferation of Armed Unmanned Aerial Vehicles</h3>
-          <p class="meta"><em>Panoply Journal</em> 2 (2021): 8–15.</p>
-        </div>
-
-        <div class="entry">
-          <h3>External Intervention and the Arab Spring</h3>
-          <p class="meta"><em>Journal of Global Politics and Current Diplomacy</em> 9, no. 2 (2021): 45–65.</p>
-        </div>
-
       </div>
 
     </div>
   </main>
-
   <footer>
     <div class="wrap">
       <span>&copy; 2026 Soumyadeep Bidyanta</span>
@@ -293,5 +300,32 @@
     </div>
   </footer>
 
+  <script>
+    // Tabbed sections: show one panel at a time; without JS all panels stay visible.
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.research-tabs a'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.research-panel'));
+      if (!tabs.length) return;
+      document.documentElement.classList.add('js');
+      function show(id) {
+        if (!document.getElementById(id) || !/^[a-z-]+$/.test(id)) id = 'dissertation';
+        panels.forEach(function (p) { p.hidden = (p.id !== id); });
+        tabs.forEach(function (t) {
+          if (t.getAttribute('href') === '#' + id) t.setAttribute('aria-current', 'true');
+          else t.removeAttribute('aria-current');
+        });
+      }
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function (e) {
+          e.preventDefault();
+          var id = t.getAttribute('href').slice(1);
+          show(id);
+          if (history.replaceState) history.replaceState(null, '', '#' + id);
+        });
+      });
+      window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+      show(location.hash.slice(1));
+    })();
+  </script>
 </body>
 </html>

@@ -8,7 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="wide">
 
   <header>
     <div class="wrap">
@@ -38,56 +38,120 @@
   <main>
     <div class="wrap">
 
-      <p class="eyebrow">Teaching</p>
-      <h1>Teaching</h1>
+      <h1 class="sr-only">Teaching</h1>
 
-      <div class="lede">
-        <p>
-          I was the instructor of record for a quantitative research methods course at Cincinnati.
-          I believe in upholding high standards for everyone, including myself. I use a mix of interactive
-          lectures and student-led discussions. In my assessment practices, I prioritize transparency and 
-          feedback. I train my students in transferable skills such as critical thinking, problem solving, 
-          developing cogent logical arguments, and clear writing. I am a believer in evidence-based teaching,
-          and always trying to improving myself. 
-        </p>
-        <p>
-          I take an active interest in my students’ own research interests, and I actively guide them in 
-          developing those by teaching them how to ask better questions, where to look for data, and how best 
-          to answer the questions with the data they have. I believe that my in-class guidance has helped several 
-          students identify appropriate topics for their capstone research. I would also love to involve students
-          in my own research projects.
-        </p>
-    
+      <div class="research-grid">
 
-        
+        <nav class="research-tabs" aria-label="Teaching sections">
+          <a id="tab-philosophy" href="#philosophy">Philosophy</a>
+          <a id="tab-quant-methods" href="#quant-methods">Quantitative methods</a>
+          <a id="tab-courses" href="#courses">Courses I can teach</a>
+        </nav>
 
-        </p>
-      </div>
+        <div class="research-main">
 
-      <div class="section">
-        <h2>Courses taught</h2>
+        <section class="research-panel" id="philosophy" aria-labelledby="tab-philosophy">
+          <h2 class="sr-only">Teaching philosophy</h2>
+          <div class="lede">
+            <p>
+              I was the instructor of record for a quantitative research methods course at Cincinnati. I believe in upholding high standards for everyone, including myself. I use a mix of interactive lectures and student-led discussions. In my assessment practices, I prioritize transparency and feedback. I train my students in transferable skills such as critical thinking, problem solving, developing cogent logical arguments, and clear writing. I am a believer in evidence-based teaching, and always trying to improving myself.
+            </p>
+            <p>
+              I take an active interest in my students’ own research interests, and I actively guide them in developing those by teaching them how to ask better questions, where to look for data, and how best to answer the questions with the data they have. I believe that my in-class guidance has helped several students identify appropriate topics for their capstone research. I would also love to involve students in my own research projects.
+            </p>
+          </div>
+        </section>
 
-        <div class="entry">
-          <h3>POL3001C — Quantitative Research and Data Analysis</h3>
-          <p class="meta">University of Cincinnati, SPIA</p>
-          <p>
-            An introduction to quantitative methods for political science
-            and public affairs, covering descriptive statistics, hypothesis
-            testing, and regression using Jamovi. Delivered as a 4-week,
-            fully online, asynchronous course.
-          </p>
-          <p>
-            <a href="teaching-quant-methods.html">Quantitative Research Methods resources →</a>
-            video tutorials, datasets, and guest lecture materials.
-          </p>
-        </div>
+        <section class="research-panel" id="quant-methods" aria-labelledby="tab-quant-methods">
+          <h2 class="sr-only">Quantitative methods</h2>
+  <div class="entry">
+            <h3>POL3001C — Quantitative Research and Data Analysis</h3>
+            <p class="meta">University of Cincinnati, SPIA</p>
+            <p>
+              An introduction to quantitative methods for political science
+              and public affairs, covering descriptive statistics, hypothesis
+              testing, and regression using Jamovi. Delivered as a 4-week,
+              fully online, asynchronous course.
+            </p>
+          </div>
 
-      </div>
+  <div class="entry">
+            <h3>Jamovi video tutorials</h3>
+            <p class="meta">YouTube playlist</p>
+            <p>
+              A series of walkthroughs covering descriptive statistics, hypothesis
+              testing, and regression in Jamovi, aimed at students with no prior
+              statistical software experience.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="https://www.youtube.com/playlist?list=PLSf2QUmcazR4">Watch on YouTube</a>
+            </div>
+          </div>
 
-      <div class="section">
-        <h2>Courses I can teach</h2>
+  <div class="entry">
+            <h3>Teaching datasets</h3>
+            <p class="meta">GitHub repository</p>
+            <p>
+              Cleaned datasets for in-class exercises and assignments, organized
+              for use alongside the video tutorials above.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="https://github.com/sbidyanta/teaching_datasets">View repository</a>
+            </div>
+          </div>
 
-        <div class="entry">
+  <div class="entry">
+            <h3>Guest lecture: Quantitative Research Methods</h3>
+            <p class="meta">Slide deck &amp; outline</p>
+            <p>
+              Slides and a written outline from a guest lecture on doing
+              quantitative research — from picking a research question to
+              building and extending a dataset.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="quant-methods-slides.pptx">Download slides (.pptx)</a>
+              <a class="btn" href="quant-methods-outline.pdf">Download outline (PDF)</a>
+            </div>
+          </div>
+
+  <div class="entry">
+            <h3>What the lecture covers</h3>
+            <p>
+              The outline walks through three parts: choosing between qualitative
+              and quantitative approaches, practical data-handling skills, and how
+              to develop a research idea.
+            </p>
+            <ul>
+              <li>
+                <strong>Practical skills</strong> — working in R alongside Stata
+                (including the <code>peacesciencer</code> and
+                <code>democracyData</code> packages), common data structures
+                (cross-sectional, country-year, dyad-year), reshaping data
+                between wide and long formats, joining data frames, and
+                constructing new variables.
+              </li>
+              <li>
+                <strong>Reading quantitative papers critically</strong> —
+                identifying the research question, hypotheses, and key
+                variables; evaluating how variables are operationalized and
+                measured; assessing the choice of statistical technique; and
+                checking whether the author's interpretation and robustness
+                checks are adequate.
+              </li>
+              <li>
+                <strong>Generating research ideas from existing work</strong> —
+                replicating published results, extending a dataset's time
+                coverage, filling missing values, improving variable
+                measurement, adding control variables, and testing new
+                statistical techniques on an existing question.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="research-panel" id="courses" aria-labelledby="tab-courses">
+          <h2 class="sr-only">Courses I can teach</h2>
+          <div class="entry">
           <ol>
             <li>Introduction to International Relations</li>
             <li>Introduction to International Security</li>
@@ -97,11 +161,13 @@
             <li>Introduction to Survey Methods</li>
           </ol>
         </div>
+        </section>
+
+        </div>
       </div>
 
     </div>
   </main>
-
   <footer>
     <div class="wrap">
       <span>&copy; 2026 Soumyadeep Bidyanta</span>
@@ -114,5 +180,32 @@
     </div>
   </footer>
 
+  <script>
+    // Tabbed sections: show one panel at a time; without JS all panels stay visible.
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.research-tabs a'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.research-panel'));
+      if (!tabs.length) return;
+      document.documentElement.classList.add('js');
+      function show(id) {
+        if (!document.getElementById(id) || !/^[a-z-]+$/.test(id)) id = 'philosophy';
+        panels.forEach(function (p) { p.hidden = (p.id !== id); });
+        tabs.forEach(function (t) {
+          if (t.getAttribute('href') === '#' + id) t.setAttribute('aria-current', 'true');
+          else t.removeAttribute('aria-current');
+        });
+      }
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function (e) {
+          e.preventDefault();
+          var id = t.getAttribute('href').slice(1);
+          show(id);
+          if (history.replaceState) history.replaceState(null, '', '#' + id);
+        });
+      });
+      window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+      show(location.hash.slice(1));
+    })();
+  </script>
 </body>
 </html>

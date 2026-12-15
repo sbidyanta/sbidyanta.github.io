@@ -6,11 +6,11 @@
 
 :root {
   --paper: #FFFFFF;       /* page background */
-  --paper-deep: #EFEAE0;  /* card / panel background */
+  --paper-deep: #EAF1FA;  /* card / panel background */
   --ink: #20293A;         /* primary text */
   --slate: #6E7A89;       /* secondary text */
-  --accent: #B3492F;      /* rust — used sparingly for emphasis & links */
-  --hairline: #DCD6C7;    /* dividers, borders */
+  --accent: #1F5FA8;      /* blue — used sparingly for emphasis & links */
+  --hairline: #D3DDEA;    /* dividers, borders */
 
   --serif: "Source Serif 4", Georgia, serif;
   --sans: "IBM Plex Sans", -apple-system, Segoe UI, sans-serif;
@@ -395,9 +395,22 @@ body.wide .wrap { max-width: 1100px; }
 .home-side h2 { font-size: 22px; margin-bottom: 14px; }
 
 .home-side .tags {
-  flex-direction: column;
-  align-items: flex-start;
+  display: block;
   margin: 0;
+}
+
+.home-side .tags li {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--ink);
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0 0 8px;
 }
 
 .home-main h1 { margin-bottom: 20px; }

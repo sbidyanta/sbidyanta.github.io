@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="wide">
 
   <header>
     <div class="wrap">
@@ -39,27 +39,21 @@
   <main>
     <div class="wrap">
 
-      <div class="hero">
-        <div class="hero-text">
-          <p class="eyebrow">PhD Candidate, Political Science</p>
-          <h1>Soumyadeep Bidyanta</h1>
-          <p class="tagline">
-            I study nuclear proliferation, cyber conflict, and the politics of
-            emerging technology. PhD Candidate, School of Public and
-            International Affairs, University of Cincinnati.
-          </p>
-        </div>
-        <div class="hero-photo">
-          <img src="bidyanta_photo.jpeg" alt="Soumyadeep Bidyanta">
-        </div>
-      </div>
+      <div class="home-grid">
 
-      <ul class="tags">
-        <li>Nuclear Proliferation</li>
-        <li>Cyber Conflict</li>
-        <li>AI Governance</li>
-        <li>Quantitative Methods</li>
-      </ul>
+      <aside class="home-side">
+        <img class="home-photo" src="bidyanta_photo.jpeg" alt="Soumyadeep Bidyanta">
+        <h2>Research Interests</h2>
+        <ul class="tags">
+          <li>Nuclear Proliferation</li>
+          <li>Cyber Conflict</li>
+          <li>AI Governance</li>
+          <li>Quantitative Methods</li>
+        </ul>
+      </aside>
+
+      <div class="home-main">
+      <h1>Soumyadeep Bidyanta</h1>
 
       <div class="lede">
         <p>
@@ -144,6 +138,10 @@
         <a class="btn" href="cv.html">Download CV</a>
         <a class="btn" href="contact.html">Contact</a>
       </div>
+
+      </div><!-- /home-main -->
+
+      </div><!-- /home-grid -->
 
     </div>
   </main>

@@ -373,6 +373,11 @@ footer a:hover { color: var(--accent); }
 
 body.wide .wrap { max-width: 1100px; }
 
+/* on wide pages let reading text use more of the width (still capped for readability) */
+.wide .lede { max-width: 60em; }
+.wide .entry p { max-width: 60em; }
+.wide .entry li, .wide .lede li { max-width: 60em; }
+
 /* ---------- home page: sidebar + main column ---------- */
 
 .home-grid {
